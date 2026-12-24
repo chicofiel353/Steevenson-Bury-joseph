@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#100d20">
+<title>STEEV | IA + Dropshipping</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#090a12;color:#f8f7ff;font-family:system-ui,-apple-system,sans-serif}.page{width:min(100%,520px);margin:auto;padding:14px}.brand{display:flex;justify-content:space-between;align-items:center;padding:8px 2px 14px}.logo{font-weight:950;letter-spacing:.16em;font-size:1.2rem}.logo span{color:#ff9a4a}.tag{font-size:.68rem;color:#c6b6ff;border:1px solid #493866;border-radius:30px;padding:6px 9px}.screen{position:relative;overflow:hidden;aspect-ratio:9/16;border-radius:20px;border:1px solid #39324e;background:radial-gradient(ellipse at 50% 35%,#3b2354,#100d20 70%);display:flex;flex-direction:column;justify-content:space-between;padding:16px;isolation:isolate}.screen:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#07070de8,transparent 70%);z-index:-1}.topline{font-size:.7rem;font-weight:800;letter-spacing:.13em;color:#b6f7ff}.mascot{position:absolute;width:86%;left:7%;top:20%;height:auto;max-height:54%;object-fit:cover;border-radius:16px;box-shadow:0 16px 50px #0008;opacity:.94}.copy{position:relative;margin-top:auto;padding-top:15px}.kicker{font-size:.7rem;letter-spacing:.15em;color:#ffb36b;font-weight:850}.headline{font-size:clamp(2.2rem,9vw,3.5rem);line-height:.94;letter-spacing:-.06em;font-weight:950;margin:10px 0}.headline em{font-style:normal;color:#ffad67}.desc{font-size:.96rem;line-height:1.45;color:#e2dff1;max-width:400px}.progress{height:4px;background:#ffffff24;border-radius:10px;margin-top:14px;overflow:hidden}.bar{height:100%;width:0;background:linear-gradient(90deg,#ff9a4a,#c7a5ff);transition:width .2s linear}.controls{display:flex;gap:8px;margin-top:12px}.btn{border:0;border-radius:12px;padding:12px 14px;font-weight:800;background:linear-gradient(110deg,#ff9a4a,#a58aff);color:#171020;flex:1}.btn.alt{background:#19162a;color:#fff;border:1px solid #39324e}.caption{color:#a9a4bf;font-size:.75rem;line-height:1.45;margin:12px 2px}.script{background:#12101e;border:1px solid #29243b;padding:14px;border-radius:14px;margin-top:12px}.script h2{font-size:1rem;margin:0 0 8px}.script p{font-size:.88rem;color:#d5d0e7;line-height:1.5;margin:0}.note{font-size:.72rem;color:#9892ae;margin-top:10px}
+</style>
+</head>
+<body><main class="page">
+<div class="brand"><div class="logo">STEEV<span>.</span></div><div class="tag">IA × DROPSHIPPING</div></div>
+<section class="screen" aria-label="Promo animada STEEV">
+<div class="topline">UNA IDEA DIGITAL · PASO A PASO</div>
+<img class="mascot" src="https://pub-b17e57bd543b479bafac2b7b8d1b4432.r2.dev/flow-studio-images/d5a1a129-e945-45af-9884-3838d4f00228/91e8d1ff-eddb-4ac0-9f3f-988e054d1974.webp" alt="Vista previa de la escena con mascota naranja">
+<div class="copy"><div class="kicker" id="kicker">TU IDEA, CON IA</div><div class="headline" id="headline">¿Y si tu tienda <em>empezara hoy?</em></div><p class="desc" id="desc">La inteligencia artificial puede ayudarte a investigar productos y preparar tu tienda online.</p><div class="progress"><div class="bar" id="bar"></div></div></div>
+</section>
+<div class="controls"><button class="btn" id="play">▶ Reproducir promo</button><button class="btn alt" id="voice">🔊 Escuchar guion</button></div>
+<div class="caption">Promo vertical estilo Reels/TikTok. Reproduce las escenas o escucha la narración. Esta página animada es una alternativa gratuita; no es un archivo MP4 exportado.</div>
+<section class="script"><h2>Guion de voz</h2><p id="scriptText">¿Quieres explorar el dropshipping con ayuda de la inteligencia artificial? Usa la IA para investigar productos, comparar proveedores y redactar fichas y anuncios. Revisa costes, envíos y políticas antes de vender. Empieza pequeño, mide resultados y recuerda: no hay ganancias garantizadas. STEEV: aprende, prueba y mejora.</p><div class="note">La IA ayuda con tareas, pero no garantiza ventas ni beneficios. Comprueba siempre la fiabilidad del proveedor y los costes reales.</div></section>
+</main>
+<script>
+const scenes=[
+{k:"TU IDEA, CON IA",h:"¿Y si tu tienda <em>empezara hoy?</em>",d:"La inteligencia artificial puede ayudarte a investigar productos y preparar tu tienda online.",s:"¿Quieres explorar el dropshipping con ayuda de la inteligencia artificial? La IA puede ayudarte a investigar productos y preparar tu tienda online."},
+{k:"PASO 1 · INVESTIGA",h:"Encuentra un producto <em>con demanda.</em>",d:"Analiza tendencias, necesidades reales y competencia. No elijas solo porque algo se vea viral.",s:"Primero, investiga productos. Analiza tendencias, necesidades reales y competencia. No elijas solo porque algo se vea viral."},
+{k:"PASO 2 · VERIFICA",h:"Proveedores claros. <em>Costes reales.</em>",d:"Compara tiempos de envío, calidad, devoluciones y margen antes de publicar una oferta.",s:"Segundo, compara proveedores, tiempos de envío, calidad, devoluciones y margen antes de publicar una oferta."},
+{k:"PASO 3 · CREA",h:"La IA prepara tu <em>contenido.</em>",d:"Crea borradores de fichas, imágenes y anuncios. Revisa los datos y sé honesto con tus clientes.",s:"Tercero, usa la IA para crear borradores de fichas y anuncios. Revisa la información y sé honesto con tus clientes."},
+{k:"STEEV · EMPIEZA CON CABEZA",h:"Prueba. Mide. <em>Mejora.</em>",d:"Empieza pequeño, calcula todos los gastos y recuerda: no hay ganancias garantizadas.",s:"Empieza pequeño, calcula todos los gastos y mide los resultados. El dropshipping no garantiza ganancias. STEEV: aprende, prueba y mejora."}
+];
+let idx=0,timer=null,voiceOn=false;const $=id=>document.getElementById(id);
+function show(i){idx=i;const s=scenes[i];$('kicker').textContent=s.k;$('headline').innerHTML=s.h;$('desc').textContent=s.d;$('bar').style.width=((i+1)/scenes.length*100)+'%'}
+function stop(){if(timer){clearInterval(timer);timer=null}$('play').textContent='▶ Reproducir promo'}
+$('play').onclick=()=>{if(timer){stop();return}show(0);$('play').textContent='Ⅱ Pausar promo';timer=setInterval(()=>{if(idx>=scenes.length-1){stop();return}show(idx+1)},3800)};
+$('voice').onclick=()=>{if(!('speechSynthesis'in window)){alert('La lectura de voz no está disponible en este navegador. Puedes leer el guion debajo.');return}if(speechSynthesis.speaking){speechSynthesis.cancel();$('voice').textContent='🔊 Escuchar guion';return}const u=new SpeechSynthesisUtterance(scenes.map(s=>s.s).join(' '));u.lang='es-MX';u.rate=.95;u.onend=()=>{$('voice').textContent='🔊 Escuchar guion'};$('voice').textContent='■ Detener voz';speechSynthesis.speak(u)};
+show(0);
+</script></body></html>
